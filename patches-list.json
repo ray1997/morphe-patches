@@ -70,6 +70,34 @@
         }
       ],
       "options": []
+    },
+    {
+      "name": "Remove sound effects",
+      "description": "Mutes the workout cheer and countdown cues. Music, video and voice guidance are unchanged.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "menloseweight.loseweightappformen.weightlossformen",
+          "name": "Lose Weight App for Men",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#1E88E5",
+          "signatures": [
+            "7693299d6fcea8fc44ef82b44410d72acfa060781d0806eb81676826f1ef3f74"
+          ],
+          "targets": [
+            {
+              "version": "2.4.37",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
     }
   ]
 }

@@ -3,7 +3,7 @@ group = "app.ray"
 patches {
     about {
         name = "Ray's Patches"
-        description = "Morphe patches for LINE and YouTube"
+        description = "Morphe patches for LINE, YouTube and Lose Weight App for Men"
         source = "git@github.com:ray1997/morphe-patches.git"
         author = "ray1997"
         contact = "na"

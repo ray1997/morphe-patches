@@ -4,9 +4,9 @@ Guidance for coding agents working in this repository. `CLAUDE.md` is a symlink 
 
 ## What this is
 
-**Ray's Patches** is a Morphe patch bundle with two resource patches: **Custom icons mod** for
-LINE and **Custom icons mod (YouTube)**. They replace the apps' drawables with Microsoft Fluent
-icons. There is no bytecode patch and no extension module.
+**Ray's Patches** is a Morphe patch bundle with two resource patches and one bytecode patch:
+**Custom icons mod** for LINE, **Custom icons mod (YouTube)** and **Remove sound effects** for Lose
+Weight App for Men. There is no extension module.
 
 Package root: `app.ray.patches`.
 
@@ -37,6 +37,8 @@ The release workflow reads the credentials from the `GPR_USER` and `GPR_KEY` rep
 - **`youtube/customicons/YouTubeCustomIconsPatch.kt`** is the YouTube patch.
 - **`youtube/customicons/YouTubeTargets.kt`** lists each YouTube drawable, its Fluent icon and
   whether it is a vector or a PNG/WebP.
+- **`loseweight/mutesounds/MuteSoundEffectsPatch.kt`** empties the app's SoundPool play method.
+  It matches `SoundPool.play(IFFIIF)I` and does not depend on the obfuscated class name.
 - **`patches/src/main/resources/fluent-icons/`** holds the Fluent vector XMLs, copied from
   `microsoft/fluentui-system-icons` (MIT). `LICENSE` is bundled with them.
 
@@ -81,9 +83,10 @@ screen is drawn in Compose, not in a drawable, so a resource patch cannot change
 
 ## Supported versions
 
-`app.ray.patches.shared.Constants` pins LINE 26.14.0, 26.15.1 and 26.16.0, and YouTube 21.30.216.
-The YouTube version is the non-experimental upstream Morphe target. The resource names are the
-compatibility contract. Add a version only after applying the bundle to it.
+`app.ray.patches.shared.Constants` pins LINE 26.14.0, 26.15.1 and 26.16.0, YouTube 21.30.216, and
+Lose Weight App for Men 2.4.37. The YouTube version is the non-experimental upstream Morphe
+target. The resource and method names are the compatibility contract. Add a version only after
+applying the bundle to it.
 
 ## Release
 

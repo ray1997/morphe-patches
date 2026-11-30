@@ -60,4 +60,23 @@ object Constants {
             ),
         ),
     )
+
+    /**
+     * Lose Weight App for Men (menloseweight.loseweightappformen.weightlossformen).
+     *
+     * The APK comes as an XAPK with a base APK and density/ABI splits.
+     */
+    val COMPATIBILITY_LOSEWEIGHT = Compatibility(
+        name = "Lose Weight App for Men",
+        packageName = "menloseweight.loseweightappformen.weightlossformen",
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0x1E88E5,
+        signatures = setOf("7693299d6fcea8fc44ef82b44410d72acfa060781d0806eb81676826f1ef3f74"),
+        targets = listOf(
+            AppTarget(
+                version = "2.4.37",
+                minSdk = 26,
+            ),
+        ),
+    )
 }

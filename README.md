@@ -1,7 +1,7 @@
 # 🧩 Ray's Patches
 
-A Morphe patch bundle for **LINE** and **YouTube**. It replaces their UI icons with
-**Microsoft Fluent** icons.
+A Morphe patch bundle for **LINE**, **YouTube** and **Lose Weight App for Men**. It replaces
+their UI icons with **Microsoft Fluent** icons and can mute the workout sound effects.
 
 ## Custom icons mod (LINE)
 
@@ -29,10 +29,17 @@ assets are left alone.
 
 **Supported YouTube version:** 21.30.216.
 
+## Remove sound effects (Lose Weight App for Men)
+
+Mutes the workout cheer and countdown cues. The app's music, video and voice guidance are
+unchanged.
+
+**Supported version:** 2.4.37.
+
 ## Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v3.15.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.15.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;2 patches total
+> **[v3.15.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.15.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;3 patches total
 <details open>
 <summary>📦 LINE&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -60,6 +67,21 @@ assets are left alone.
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Custom icons mod (YouTube)](#custom-icons-mod-youtube) | Replaces YouTube's bottom bar, top bar, player controls and common action icons with Microsoft Fluent icons. PNG-only icons are rebuilt as vectors with the same resource name. Brand, illustration and thumbnail assets stay unchanged. |  |
+
+</details>
+
+<details open>
+<summary>📦 Lose Weight App for Men&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 2.4.37 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Remove sound effects](#remove-sound-effects) | Mutes the workout cheer and countdown cues. Music, video and voice guidance are unchanged. |  |
 
 </details>
 
