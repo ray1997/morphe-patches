@@ -39,7 +39,7 @@ unchanged.
 ## Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v3.15.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.15.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;3 patches total
+> **[v3.16.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.16.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;3 patches total
 <details open>
 <summary>📦 LINE&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>

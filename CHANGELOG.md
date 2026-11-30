@@ -1,3 +1,9 @@
+## [3.16.0](https://github.com/ray1997/morphe-patches/compare/v3.15.0...v3.16.0) (2026-11-30)
+
+### ✨ New Features
+
+* **Lose Weight App for Men - Remove sound effects:** mute in-app sound effects ([578d9dc](https://github.com/ray1997/morphe-patches/commit/578d9dc8d0e3776e7f7d7d049e26ebf8009cce24))
+
 ## [3.15.0](https://github.com/ray1997/morphe-patches/compare/v3.14.0...v3.15.0) (2026-11-19)
 
 ### ✨ New Features
