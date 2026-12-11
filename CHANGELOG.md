@@ -1,3 +1,9 @@
+## [3.17.0](https://github.com/ray1997/morphe-patches/compare/v3.16.0...v3.17.0) (2026-12-11)
+
+### ✨ New Features
+
+* **Ricoh Smart Device Connector - Suppress permission warning:** suppress the MFP permission dialog ([a2c1885](https://github.com/ray1997/morphe-patches/commit/a2c1885c57bec4ae94c8338ca2406f0fe153e262))
+
 ## [3.16.0](https://github.com/ray1997/morphe-patches/compare/v3.15.0...v3.16.0) (2026-11-30)
 
 ### ✨ New Features
