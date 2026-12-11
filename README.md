@@ -1,7 +1,8 @@
 # 🧩 Ray's Patches
 
-A Morphe patch bundle for **LINE**, **YouTube** and **Lose Weight App for Men**. It replaces
-their UI icons with **Microsoft Fluent** icons and can mute the workout sound effects.
+A Morphe patch bundle for **LINE**, **YouTube**, **Lose Weight App for Men** and **Ricoh Smart
+Device Connector**. It replaces UI icons with **Microsoft Fluent** icons, mutes workout sound
+effects, and can suppress an unnecessary permission warning.
 
 ## Custom icons mod (LINE)
 
@@ -36,10 +37,18 @@ unchanged.
 
 **Supported version:** 2.4.37.
 
+## Suppress permission warning (Ricoh Smart Device Connector)
+
+Stops the "This app is currently not permitted to use all of this smart device's functions"
+dialog from appearing on the MFP screen. The app's permission checks are bypassed only for that
+warning; the app's own functions are unchanged.
+
+**Supported version:** 3.17.0.
+
 ## Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v3.16.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.16.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;3 patches total
+> **[v3.16.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.16.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;4 patches total
 <details open>
 <summary>📦 LINE&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -82,6 +91,21 @@ unchanged.
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Remove sound effects](#remove-sound-effects) | Mutes the workout cheer and countdown cues. Music, video and voice guidance are unchanged. |  |
+
+</details>
+
+<details open>
+<summary>📦 Ricoh Smart Device Connector&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 3.17.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Suppress permission warning](#suppress-permission-warning) | Stops the "not permitted to use all of this smart device's functions" dialog from appearing on the MFP screen. |  |
 
 </details>
 

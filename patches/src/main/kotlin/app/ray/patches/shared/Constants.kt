@@ -79,4 +79,24 @@ object Constants {
             ),
         ),
     )
+
+    /**
+     * Ricoh Smart Device Connector (com.ricoh.smartdeviceconnector).
+     *
+     * Single APK. The MFP screen checks a list of runtime permissions and shows a warning
+     * dialog when any of them is denied.
+     */
+    val COMPATIBILITY_RICOH = Compatibility(
+        name = "Ricoh Smart Device Connector",
+        packageName = "com.ricoh.smartdeviceconnector",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0xC8102E,
+        signatures = setOf("a03f678c91d159f8ee317719305092a68c59e8977074778ba17ce7a3eed9875f"),
+        targets = listOf(
+            AppTarget(
+                version = "3.17.0",
+                minSdk = 24,
+            ),
+        ),
+    )
 }

@@ -4,9 +4,10 @@ Guidance for coding agents working in this repository. `CLAUDE.md` is a symlink 
 
 ## What this is
 
-**Ray's Patches** is a Morphe patch bundle with two resource patches and one bytecode patch:
-**Custom icons mod** for LINE, **Custom icons mod (YouTube)** and **Remove sound effects** for Lose
-Weight App for Men. There is no extension module.
+**Ray's Patches** is a Morphe patch bundle with two resource patches and two bytecode patches:
+**Custom icons mod** for LINE, **Custom icons mod (YouTube)**, **Remove sound effects** for Lose
+Weight App for Men, and **Suppress permission warning** for Ricoh Smart Device Connector. There
+is no extension module.
 
 Package root: `app.ray.patches`.
 
@@ -39,6 +40,8 @@ The release workflow reads the credentials from the `GPR_USER` and `GPR_KEY` rep
   whether it is a vector or a PNG/WebP.
 - **`loseweight/mutesounds/MuteSoundEffectsPatch.kt`** empties the app's SoundPool play method.
   It matches `SoundPool.play(IFFIIF)I` and does not depend on the obfuscated class name.
+- **`ricoh/suppresswarning/SuppressPermissionWarningPatch.kt`** empties the MFP activity's
+  permission-check method. It matches the `ACCESS_LOCAL_NETWORK` literal, which is unique to it.
 - **`patches/src/main/resources/fluent-icons/`** holds the Fluent vector XMLs, copied from
   `microsoft/fluentui-system-icons` (MIT). `LICENSE` is bundled with them.
 
@@ -83,10 +86,10 @@ screen is drawn in Compose, not in a drawable, so a resource patch cannot change
 
 ## Supported versions
 
-`app.ray.patches.shared.Constants` pins LINE 26.14.0, 26.15.1 and 26.16.0, YouTube 21.30.216, and
-Lose Weight App for Men 2.4.37. The YouTube version is the non-experimental upstream Morphe
-target. The resource and method names are the compatibility contract. Add a version only after
-applying the bundle to it.
+`app.ray.patches.shared.Constants` pins LINE 26.14.0, 26.15.1 and 26.16.0, YouTube 21.30.216,
+Lose Weight App for Men 2.4.37, and Ricoh Smart Device Connector 3.17.0. The YouTube version is
+the non-experimental upstream Morphe target. The resource and method names are the compatibility
+contract. Add a version only after applying the bundle to it.
 
 ## Release
 
