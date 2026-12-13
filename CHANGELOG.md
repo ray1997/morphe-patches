@@ -1,3 +1,10 @@
+## [3.18.0](https://github.com/ray1997/morphe-patches/compare/v3.17.0...v3.18.0) (2026-12-13)
+
+### ✨ New Features
+
+* **Ricoh Smart Device Connector - Hide RICOH Smart Integration:** hide the RSI tile everywhere ([9414b27](https://github.com/ray1997/morphe-patches/commit/9414b27bc8fcb7c5dd14e35c3b04591d38654602))
+* **Ricoh Smart Device Connector - Use file-based Backup / Restore:** redirect RSI backup rows to file backup ([206dda1](https://github.com/ray1997/morphe-patches/commit/206dda160d15382c2b6519f7d93770e98f720c38))
+
 ## [3.17.0](https://github.com/ray1997/morphe-patches/compare/v3.16.0...v3.17.0) (2026-12-11)
 
 ### ✨ New Features
