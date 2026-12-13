@@ -4,10 +4,10 @@ Guidance for coding agents working in this repository. `CLAUDE.md` is a symlink 
 
 ## What this is
 
-**Ray's Patches** is a Morphe patch bundle with two resource patches and two bytecode patches:
+**Ray's Patches** is a Morphe patch bundle with two resource patches and three bytecode patches:
 **Custom icons mod** for LINE, **Custom icons mod (YouTube)**, **Remove sound effects** for Lose
-Weight App for Men, and **Suppress permission warning** for Ricoh Smart Device Connector. There
-is no extension module.
+Weight App for Men, and **Suppress permission warning** and **Hide RICOH Smart Integration** for
+Ricoh Smart Device Connector. There is no extension module.
 
 Package root: `app.ray.patches`.
 
@@ -42,6 +42,10 @@ The release workflow reads the credentials from the `GPR_USER` and `GPR_KEY` rep
   It matches `SoundPool.play(IFFIIF)I` and does not depend on the obfuscated class name.
 - **`ricoh/suppresswarning/SuppressPermissionWarningPatch.kt`** empties the MFP activity's
   permission-check method. It matches the `ACCESS_LOCAL_NETWORK` literal, which is unique to it.
+- **`ricoh/hidersi/HideSmartIntegrationPatch.kt`** drops the `SMART_INTEGRATION` enum entry from
+  the arrays `ci1.p()` and `ci1.z()` return (a compaction loop inserted before each return), which
+  removes the RSI tile from the home screen and every function list, and turns the RSI sign-up row
+  visibility check in `lw2.b()` into an unconditional GONE.
 - **`patches/src/main/resources/fluent-icons/`** holds the Fluent vector XMLs, copied from
   `microsoft/fluentui-system-icons` (MIT). `LICENSE` is bundled with them.
 

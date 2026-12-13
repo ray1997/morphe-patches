@@ -48,7 +48,7 @@ warning; the app's own functions are unchanged.
 ## Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v3.17.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.17.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;4 patches total
+> **[v3.17.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.17.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;5 patches total
 <details open>
 <summary>📦 LINE&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -80,6 +80,22 @@ warning; the app's own functions are unchanged.
 </details>
 
 <details open>
+<summary>📦 Ricoh Smart Device Connector&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 3.17.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Hide RICOH Smart Integration](#hide-ricoh-smart-integration) | Removes the RICOH Smart Integration tile from the home menu, the MFP top-menu item lists and the sign-up suggestion in Other settings. |  |
+| [Suppress permission warning](#suppress-permission-warning) | Stops the "not permitted to use all of this smart device's functions" dialog from appearing on the MFP screen. |  |
+
+</details>
+
+<details open>
 <summary>📦 Lose Weight App for Men&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
@@ -91,21 +107,6 @@ warning; the app's own functions are unchanged.
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Remove sound effects](#remove-sound-effects) | Mutes the workout cheer and countdown cues. Music, video and voice guidance are unchanged. |  |
-
-</details>
-
-<details open>
-<summary>📦 Ricoh Smart Device Connector&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
-<br>
-
-**🎯 Supported versions:**
-
-| 3.17.0 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Suppress permission warning](#suppress-permission-warning) | Stops the "not permitted to use all of this smart device's functions" dialog from appearing on the MFP screen. |  |
 
 </details>
 
