@@ -2,7 +2,8 @@
 
 A Morphe patch bundle for **LINE**, **YouTube**, **Lose Weight App for Men** and **Ricoh Smart
 Device Connector**. It replaces UI icons with **Microsoft Fluent** icons, mutes workout sound
-effects, and can suppress an unnecessary permission warning.
+effects, syncs the cloud backup to a self-hosted server without signing in, and can suppress an
+unnecessary permission warning.
 
 ## Custom icons mod (LINE)
 
@@ -34,6 +35,18 @@ assets are left alone.
 
 Mutes the workout cheer and countdown cues. The app's music, video and voice guidance are
 unchanged.
+
+**Supported version:** 2.4.37.
+
+## Self-hosted sync (Lose Weight App for Men)
+
+Syncs the cloud backup — custom training plans and exercise progress — through a self-hosted
+server instead of Google's cloud. The server URL is a required patch option with no default;
+the server itself is not bundled, so you host your own. See
+<https://git.toonwk.uk/ray1997/fit-sync> for the Docker setup and a deployment guide.
+
+**Sync without sign-in** (off by default) removes the Google sign-in requirement so the app
+syncs with your server without any account; enable it together with the self-hosted sync patch.
 
 **Supported version:** 2.4.37.
 
@@ -117,7 +130,7 @@ warning; the app's own functions are unchanged.
 
 ## Install
 
-Download `patches-3.14.0.mpp` from the [latest release](https://github.com/ray1997/morphe-patches/releases/latest).
+Download the `patches-*.mpp` bundle from the [latest release](https://github.com/ray1997/morphe-patches/releases/latest).
 
 **Morphe Manager:** add this repository as a patch source, or import the `.mpp` file directly.
 
@@ -128,7 +141,7 @@ Download `patches-3.14.0.mpp` from the [latest release](https://github.com/ray19
 
 ```bash
 java -jar morphe-desktop-*-all.jar patch \
-  -p patches-3.14.0.mpp \
+  -p patches-*.mpp \
   -e "Custom icons mod" \
   -o LINE-icons.apk \
   /path/to/LINE.apkm
