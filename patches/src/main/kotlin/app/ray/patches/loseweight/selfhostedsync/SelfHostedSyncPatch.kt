@@ -16,20 +16,22 @@ import com.android.tools.smali.dexlib2.immutable.reference.ImmutableStringRefere
 /**
  * The app syncs its custom plans and progress through Firebase Storage. This patch points the
  * storage endpoint at a self-hosted server that speaks the same REST API, so the phone syncs
- * with that server instead of Google's cloud.
+ * with that server instead of Google's cloud. The server is not bundled: you host your own and
+ * enter its base URL here. See the fit-sync repository for the Docker setup and guide.
  */
 @Suppress("unused")
 val selfHostedSyncPatch = bytecodePatch(
     name = "Self-hosted sync",
     description = "Syncs the cloud backup through a self-hosted server instead of Google " +
-        "Firebase Storage.",
+        "Firebase Storage. You need to host a private sync server.",
     default = true,
 ) {
     val storageUrl by stringOption(
         key = "storageUrl",
-        default = "https://fit.toonwk.uk/v0",
         title = "Storage server URL",
-        description = "Base URL of the self-hosted Firebase Storage server, ending in /v0.",
+        description = "Base URL of the self-hosted Firebase Storage server, ending in /v0. " +
+            "See https://git.toonwk.uk/ray1997/fit-sync for the Docker setup and guide.",
+        required = true,
     )
 
     compatibleWith(COMPATIBILITY_LOSEWEIGHT)

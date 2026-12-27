@@ -21,11 +21,16 @@ The `Authorization: Firebase <token>` and `x-firebase-appcheck` headers are only
 a token exists (none in the sync path), so the server ignores both. The bucket stays
 `lose-weight-app-for-men.appspot.com`; only the host changes.
 
-The **Storage server URL** option defaults to `https://fit.toonwk.uk/v0` — a self-hosted
-Docker service on the home server, fronted by Nginx Proxy Manager on the LAN
-(`*.toonwk.uk`, reachable from outside through Tailscale with LAN access). Pointing the
-option back at `https://firebasestorage.googleapis.com/v0` restores Google's cloud.
+The **Storage server URL** option is required and has no default: enter the base URL of your
+own server, ending in `/v0`. The server is not bundled — see
+https://git.toonwk.uk/ray1997/fit-sync for the Docker setup (a Firebase Storage REST
+emulator plus an MCP server for AI curation) and the deployment guide. Pointing the option
+back at `https://firebasestorage.googleapis.com/v0` restores Google's cloud.
 
-Verified against the real 2.4.37 XAPK: the patched `Lrb/d;-><clinit>` holds
-`const-string v0, "https://fit.toonwk.uk/v0"`, the old URL has no code references left,
-and the modified class is moved into a new dex (STRIP_FAST mode).
+Without a Google account the app never reaches the sync paths: apply **Sync without sign-in**
+(`docs/sync-without-sign-in.md`) as well, which turns the signed-in gate on and pins the
+backup id to `local`.
+
+Verified against the real 2.4.37 XAPK: with an option set, the patched `Lrb/d;-><clinit>`
+holds `const-string v0, "<configured url>"` and the old URL has no code references left;
+with the option unset the patch fails with "The option storageUrl requires a value".
