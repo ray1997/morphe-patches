@@ -48,7 +48,7 @@ warning; the app's own functions are unchanged.
 ## Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v3.18.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.18.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;6 patches total
+> **[v3.19.0](https://github.com/ray1997/morphe-patches/releases/tag/v3.19.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;7 patches total
 <details open>
 <summary>📦 LINE&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -97,7 +97,7 @@ warning; the app's own functions are unchanged.
 </details>
 
 <details open>
-<summary>📦 Lose Weight App for Men&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 Lose Weight App for Men&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -108,6 +108,7 @@ warning; the app's own functions are unchanged.
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Remove sound effects](#remove-sound-effects) | Mutes the workout cheer and countdown cues. Music, video and voice guidance are unchanged. |  |
+| [Self-hosted sync](#self-hosted-sync) | Syncs the cloud backup through a self-hosted server instead of Google Firebase Storage. | • Storage server URL |
 
 </details>
 
